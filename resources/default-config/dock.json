@@ -1,0 +1,20 @@
+{
+    "position": "bottom",
+    "size": 64,
+    "icon_size": 48,
+    "auto_hide": false,
+    "magnification": true,
+    "magnification_max_scale": 1.4,
+    "show_recents": true,
+    "recent_count": 3,
+    "pinned_apps": [
+        "duc-files.desktop",
+        "duc-terminal.desktop",
+        "duc-settings.desktop",
+        "org.mozilla.firefox.desktop"
+    ],
+    "docklets": {
+        "trash": true,
+        "downloads": true
+    }
+}

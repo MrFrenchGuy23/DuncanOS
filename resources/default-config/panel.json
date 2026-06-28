@@ -1,0 +1,13 @@
+{
+    "height": 32,
+    "show_date": true,
+    "date_format": "EEE MMM d",
+    "time_format": "HH:mm",
+    "show_battery_percent": true,
+    "show_workspace_indicator": true,
+    "control_center": {
+        "quick_toggles": ["wifi", "bluetooth", "dnd", "night_light"],
+        "show_media_card": true,
+        "show_power_options": true
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "workspaces": {
+        "count": 4,
+        "names": ["Main", "Work", "Code", "Media"],
+        "wrap": true
+    },
+    "animations": {
+        "level": 1,
+        "window_open": true,
+        "window_close": true,
+        "workspace_switch": true,
+        "minimize_effect": "scale"
+    },
+    "input": {
+        "keyboard_repeat_delay_ms": 250,
+        "keyboard_repeat_rate": 30,
+        "natural_scroll": true,
+        "tap_to_click": false,
+        "pointer_acceleration": 0.0,
+        "focus_follows_mouse": false
+    },
+    "theme": {
+        "mode": "system",
+        "accent": "#007AFF",
+        "wallpaper": "/usr/share/wallpapers/duncanos/default.png"
+    },
+    "shortcuts": {
+        "close_window": ["Alt", "F4"],
+        "switch_workspace": ["Super", "1-9"],
+        "move_window_to_workspace": ["Super+Alt", "1-9"],
+        "toggle_fullscreen": ["Super", "F"],
+        "toggle_overview": ["Super", "Up"],
+        "launch_terminal": ["Super", "T"],
+        "lock_screen": ["Super", "L"],
+        "show_desktop": ["Super", "D"],
+        "screenshot": ["Super+Shift", "3"],
+        "screenshot_area": ["Super+Shift", "4"]
+    },
+    "performance": {
+        "disable_compositing_for_fullscreen": true,
+        "idle_inhibit_threshold_ms": 5000,
+        "frame_rate_target": 60,
+        "reduce_motion": false
+    }
+}

@@ -1,0 +1,26 @@
+[Unit]
+Description=DuncanOS Compositor
+Documentation=https://duncanos.org/docs/compositor
+Wants=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/libexec/duc/duc-compositor
+Restart=on-failure
+RestartSec=2
+Environment=DISPLAY=:0
+Environment=XDG_RUNTIME_DIR=%t
+Environment=DUC_SOCKET_PATH=%t/duc/compositor.sock
+Environment=DUC_LOG_LEVEL=info
+
+# Security
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+NoNewPrivileges=true
+CapabilityBoundingSet=CAP_SYS_TTY_CONFIG CAP_SYS_ADMIN
+SystemCallFilter=~@clock @cpu-emulation @debug @module @mount @obsolete @raw-io @reboot @swap
+
+[Install]
+WantedBy=graphical-session.target

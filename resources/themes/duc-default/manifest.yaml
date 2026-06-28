@@ -1,0 +1,6 @@
+name: Duncan Default
+version: 1.0
+author: DuncanOS Team
+description: The default DuncanOS theme — clean, modern, neutral.
+mode: system
+accent: "#007AFF"

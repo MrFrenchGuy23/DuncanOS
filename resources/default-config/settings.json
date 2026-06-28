@@ -1,0 +1,66 @@
+{
+    "general": {
+        "language": "en-US",
+        "theme_mode": "system",
+        "accent_color": "#007AFF",
+        "wallpaper": "/usr/share/wallpapers/duncanos/default.png"
+    },
+    "privacy": {
+        "auto_lock_minutes": 5,
+        "lock_on_sleep": true,
+        "analytics_enabled": false,
+        "location_enabled": false,
+        "camera_permissions": {},
+        "microphone_permissions": {}
+    },
+    "display": {
+        "scaling": 1.0,
+        "night_light": false,
+        "night_light_warmth": 0.5,
+        "night_light_schedule": "sunset_to_sunrise",
+        "refresh_rate": 60,
+        "reduce_motion": false,
+        "reduce_transparency": false
+    },
+    "sound": {
+        "output_volume": 0.7,
+        "input_volume": 0.8,
+        "output_device": "default",
+        "input_device": "default",
+        "sound_effects_enabled": true,
+        "noise_cancellation": false
+    },
+    "keyboard": {
+        "repeat_delay_ms": 250,
+        "repeat_rate": 30,
+        "caps_lock_action": "disabled"
+    },
+    "accessibility": {
+        "voiceover_enabled": false,
+        "zoom_enabled": false,
+        "zoom_modifier": "ctrl",
+        "increase_contrast": false,
+        "reduce_motion": false,
+        "reduce_transparency": false,
+        "sticky_keys": false,
+        "slow_keys": false,
+        "mouse_keys": false
+    },
+    "updates": {
+        "auto_download": true,
+        "auto_install": false,
+        "check_interval_hours": 24,
+        "channel": "stable"
+    },
+    "dock": {
+        "position": "bottom",
+        "size": 64,
+        "auto_hide": false,
+        "magnification": true
+    },
+    "desktop": {
+        "show_icons": true,
+        "show_widgets": true,
+        "widget_layer": "below_windows"
+    }
+}

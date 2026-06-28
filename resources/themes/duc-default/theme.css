@@ -1,0 +1,68 @@
+:root {
+    --duc-accent: #007AFF;
+    --duc-accent-hover: #0066D6;
+    --duc-accent-pressed: #0055B3;
+
+    --duc-bg: #1C1C1E;
+    --duc-surface: #2C2C2E;
+    --duc-surface-2: #3A3A3C;
+    --duc-text: #FFFFFF;
+    --duc-text-secondary: #AEAEB2;
+    --duc-text-tertiary: #636366;
+    --duc-border: #38383A;
+    --duc-separator: #48484A;
+
+    --duc-panel-bg: rgba(28, 28, 30, 0.85);
+    --duc-panel-blur: 30px;
+    --duc-panel-opacity: 0.85;
+
+    --duc-border-radius: 8px;
+    --duc-border-radius-small: 4px;
+    --duc-border-radius-large: 12px;
+
+    --duc-font-family: -apple-system, "SF Pro Display", "Segoe UI",
+                       Roboto, Helvetica, Arial, sans-serif;
+    --duc-font-family-mono: "SF Mono", "Cascadia Code", "Fira Code",
+                            "JetBrains Mono", monospace;
+    --duc-font-size: 13px;
+    --duc-font-size-small: 11px;
+    --duc-font-size-large: 15px;
+    --duc-font-size-huge: 20px;
+
+    --duc-titlebar-height: 32px;
+    --duc-dock-height: 64px;
+    --duc-dock-icon-size: 48px;
+    --duc-spacing: 8px;
+    --duc-spacing-double: 16px;
+
+    --duc-animation-speed: 0.25s;
+    --duc-animation-easing: cubic-bezier(0.25, 0.1, 0.25, 1.0);
+
+    --duc-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    --duc-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
+
+    --duc-success: #30D158;
+    --duc-warning: #FF9F0A;
+    --duc-error: #FF453A;
+    --duc-info: #5AC8FA;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --duc-bg: #F2F2F7;
+        --duc-surface: #FFFFFF;
+        --duc-surface-2: #E5E5EA;
+        --duc-text: #1C1C1E;
+        --duc-text-secondary: #636366;
+        --duc-text-tertiary: #AEAEB2;
+        --duc-border: #D1D1D6;
+        --duc-separator: #C6C6C8;
+
+        --duc-panel-bg: rgba(255, 255, 255, 0.85);
+        --duc-panel-blur: 30px;
+        --duc-panel-opacity: 0.85;
+
+        --duc-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        --duc-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.15);
+    }
+}

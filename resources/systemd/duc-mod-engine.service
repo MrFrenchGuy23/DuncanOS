@@ -1,0 +1,23 @@
+[Unit]
+Description=DuncanOS Mod Engine
+Documentation=https://duncanos.org/docs/mods
+BindsTo=duc-daemon.service
+After=duc-daemon.service
+
+[Service]
+Type=simple
+ExecStart=/usr/libexec/duc/duc-mod-engine
+Restart=on-failure
+RestartSec=5
+Environment=DUC_SOCKET_PATH=%t/duc/mod-engine.sock
+Environment=DUC_LOG_LEVEL=info
+
+# Security
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+NoNewPrivileges=true
+SystemCallFilter=~@clock @cpu-emulation @debug @module @mount @obsolete @raw-io @reboot
+
+[Install]
+WantedBy=duc-daemon.service

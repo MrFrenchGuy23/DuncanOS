@@ -1,0 +1,6 @@
+name: Duncan Light
+version: 1.0
+author: DuncanOS Team
+description: Clean light theme with soft colors.
+mode: light
+accent: "#007AFF"

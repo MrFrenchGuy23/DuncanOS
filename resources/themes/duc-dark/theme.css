@@ -1,0 +1,48 @@
+:root {
+    --duc-accent: #FF375F;
+    --duc-accent-hover: #E62E52;
+    --duc-accent-pressed: #CC2645;
+
+    --duc-bg: #000000;
+    --duc-surface: #1C1C1E;
+    --duc-surface-2: #2C2C2E;
+    --duc-text: #FFFFFF;
+    --duc-text-secondary: #AEAEB2;
+    --duc-text-tertiary: #636366;
+    --duc-border: #38383A;
+    --duc-separator: #48484A;
+
+    --duc-panel-bg: rgba(0, 0, 0, 0.80);
+    --duc-panel-blur: 40px;
+    --duc-panel-opacity: 0.80;
+
+    --duc-border-radius: 10px;
+    --duc-border-radius-small: 5px;
+    --duc-border-radius-large: 14px;
+
+    --duc-font-family: -apple-system, "SF Pro Display", "Segoe UI",
+                       Roboto, Helvetica, Arial, sans-serif;
+    --duc-font-family-mono: "SF Mono", "Cascadia Code", "Fira Code",
+                            "JetBrains Mono", monospace;
+    --duc-font-size: 13px;
+    --duc-font-size-small: 11px;
+    --duc-font-size-large: 15px;
+    --duc-font-size-huge: 20px;
+
+    --duc-titlebar-height: 32px;
+    --duc-dock-height: 68px;
+    --duc-dock-icon-size: 48px;
+    --duc-spacing: 8px;
+    --duc-spacing-double: 16px;
+
+    --duc-animation-speed: 0.2s;
+    --duc-animation-easing: cubic-bezier(0.25, 0.1, 0.25, 1.0);
+
+    --duc-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+    --duc-shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.6);
+
+    --duc-success: #30D158;
+    --duc-warning: #FF9F0A;
+    --duc-error: #FF453A;
+    --duc-info: #5AC8FA;
+}

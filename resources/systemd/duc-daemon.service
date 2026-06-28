@@ -1,0 +1,24 @@
+[Unit]
+Description=DuncanOS System Daemon
+Documentation=https://duncanos.org/docs/daemon
+BindsTo=duc-compositor.service
+After=duc-compositor.service network.target sound.target
+
+[Service]
+Type=dbus
+BusName=os.duncan.Daemon
+ExecStart=/usr/libexec/duc/duc-daemon
+Restart=on-failure
+RestartSec=2
+Environment=DUC_SOCKET_PATH=%t/duc/daemon.sock
+Environment=DUC_LOG_LEVEL=info
+
+# Security
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+NoNewPrivileges=true
+SystemCallFilter=~@clock @cpu-emulation @debug @module @obsolete @raw-io @reboot
+
+[Install]
+WantedBy=duc-compositor.service

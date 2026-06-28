@@ -1,0 +1,6 @@
+name: Duncan Dark
+version: 1.0
+author: DuncanOS Team
+description: Deep dark theme with vibrant accent colors.
+mode: dark
+accent: "#FF375F"
