@@ -1,2 +1,4 @@
 # DuncanOS
-It's a fast, no-nonsense Linux desktop OS. Think macOS simplicity meets Linux power — no bloat, no preinstalled junk, just a clean interface that stays out of your way. Boots in seconds, sips RAM, and you can tweak everything from themes to widgets to the shell itself without slowing things down
+I was tired of windows and linux distros (yes some are VERY annoying and hard to use) so i made my own.
+## PROGRESS
+I'm currently 50% done so prob releasing mid 2027
